@@ -1,5 +1,5 @@
 # E-Shop E-Commerce Database
-Oracle Database schema for a complete e-commerce system designed for Kontakt Home, featuring product management, order processing, customer management, and comprehensive business intelligence capabilities.
+Oracle Database schema for a complete e-commerce system designed for E-SHOP, featuring product management, order processing, customer management, and comprehensive business intelligence capabilities.
 
 ## Table of Contents
 - [Overview](#overview)
